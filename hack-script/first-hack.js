@@ -1,0 +1,10 @@
+/** @param {NS} ns */
+export async function main(ns) {
+  let scanList = ns.scan();
+  
+  for(let scanTarget of scanList) {
+    if(scanTarget === "n00dles") {
+      return await ns.hack(scanTarget);
+    }
+  }
+}
