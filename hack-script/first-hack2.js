@@ -4,6 +4,7 @@ export async function main(ns) {
   
   for(let scanTarget of scanList) {
     if(scanTarget === "n00dles") {
+      print("find target")
       return await ns.hack(scanTarget);
     }
   }
